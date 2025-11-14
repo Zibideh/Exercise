@@ -9,7 +9,6 @@ public class Exsercice16 {
             somme += notes[i];
         }
         //Calcule  de la moyenne
-
         double moyenne = (double) somme / notes.length;
         System.out.println("Moyenne:" + moyenne);
 
@@ -17,8 +16,8 @@ public class Exsercice16 {
         for (int i = 0; i < notes.length; i++) {
             double ecarts = notes[i] - moyenne;
 
-            //Ajouter + devant les valeurs positives
 
+            //Ajouter + devant les valeurs positives
             String signe = (ecarts > 0) ? "+" : "";
 
             System.out.println("Note " + (i + 1) + " : " + notes[i] + ", écart : " + signe + ecarts);

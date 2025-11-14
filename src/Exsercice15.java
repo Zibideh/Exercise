@@ -1,6 +1,4 @@
 public class Exsercice15 {
-    public class TrouverMinimum {
-
         // Méthode pour trouver le minimum et son index
         public static void afficherMinimum(int[] tableau) {
             int min = tableau[0];
@@ -32,4 +30,4 @@ public class Exsercice15 {
             afficherMinimum(tableau); // Appel de la méthode
         }
     }
-}
+

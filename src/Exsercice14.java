@@ -2,6 +2,7 @@ public class Exsercice14 {
     //Méthode pour calculer le produit des éléments dans un tableau
     public static int calculerProduit(int[] tableau) {
         int produit = 1;
+
         for (int valeur : tableau) {
             produit *= valeur;
         }
